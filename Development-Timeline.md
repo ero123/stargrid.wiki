@@ -1,7 +1,7 @@
-## # November 2019 - February 2020
+## November 2019 - February 2020
 The team makes significant progress communicating designs with BMW and presents the prototype for our project in VR and using the Leap Motion. We showcase a couple of interesting gestures mixed with eye tracking. We book our flights to Munich!
 
-## # March 2020
+## March 2020
 COVID-19 strikes and scatters the Maestro team. Last minute plans are cancelled and the fate of our old project is uncertain. We all end up in the same timezone, but on very different parts of the West Coast. Nobody owns a VR headset that can run our old project's code. Morale is low. Everyone wishes they had a Patagonia.
 
 ## April 2020
