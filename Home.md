@@ -1,0 +1,1 @@
+Welcome to the Stargrid1 wiki! This was a senior project for CS210: Software Senior Project in Computer Science at Stanford University in spring 2020. It is duplicated from the original project, which existed on the class' repo.
