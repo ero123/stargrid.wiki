@@ -3,9 +3,10 @@ First, run npm install. Then npm start. Done! The site is now running on localho
 
 The only files we are editing are in:
 
-src/
-dist/index.html
-dist/main.css
+* src/
+* dist/index.html
+* dist/main.css
+
 dist-server/ and parts of dist/ are auto generated during the build step, which is packaged inside of npm start.
 
 # Directory Structure
