@@ -1,5 +1,5 @@
 # Maze Game
-First, run npm install. Then npm start. Done! The site is now running on localhost:3000 (or localhost).
+First, run npm install. Then npm start. Done! The site is now running on localhost.
 
 The only files we are editing are in:
 
